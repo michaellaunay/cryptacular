@@ -1,0 +1,55 @@
+{
+ "bcrypt": [
+  {
+   "password": "xyzzy",
+   "hash": "$2a$10$IMLTcHZoqKt17giJtyw8C.oWRCUeAeVpVacd3HB0YGR/PunU/F5qC"
+  },
+  {
+   "password": "hashy the ☃",
+   "hash": "$2a$10$8uqa7olisnpI/TwFGpkraepsoPUL8FN7nvCdxwAM2UiTgIESyV46."
+  },
+  {
+   "password": "Michaël@Logikascium-écréall",
+   "hash": "$2a$10$V.pTvKcOiwVglekrznhBReA6Ke014td83jWdMxxh1HiIdhHmnNupq"
+  },
+  {
+   "password": "",
+   "hash": "$2a$10$i.IXm2y.6S.z8isgCzV1Xu5Vx3k81yrHO.LDmmDP8TS6y/LT7LbQa"
+  },
+  {
+   "password": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "hash": "$2a$10$S8Jwgt7vmKO6ifke5shq5.16eDBXdBS/y8qjrjXU0C92JnPpsc3LG"
+  },
+  {
+   "password": "ppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppIGNORED-TAIL",
+   "hash": "$2a$10$dRnwVAv/AIqy6SHo0K.0NubyKjnO/bIJVdqflOzRegm4hhZKJl4Zi"
+  }
+ ],
+ "pbkdf2": [
+  {
+   "password": "xyzzy",
+   "salt_b64": "MDEyMzQ1Njc4OWFiY2RlZg==",
+   "rounds": 4096,
+   "keylen": 20,
+   "encoded": "$p5k2$1000$MDEyMzQ1Njc4OWFiY2RlZg==$80z4_q3kDAzMTld6aWY5vbDfpeE="
+  },
+  {
+   "password": "hashy the ☃",
+   "salt_b64": "AAECA3NhbHQtYmlu//79/A==",
+   "rounds": 999,
+   "keylen": 20,
+   "encoded": "$p5k2$3e7$AAECA3NhbHQtYmlu__79_A==$ugT_GOimELxA2-UardfQYv9fBtE="
+  },
+  {
+   "password": "Michaël",
+   "salt_b64": "c2FsdHNhbHRzYWx0c2FsdA==",
+   "rounds": 4096,
+   "keylen": 24,
+   "encoded": "$p5k2$1000$c2FsdHNhbHRzYWx0c2FsdA==$AT3rBnwZV949uiz9BgnHYPjBBxUaOsrj"
+  }
+ ],
+ "meta": {
+  "bcrypt_generator": "deployed _bcrypt.abi3.so crypt_rn, cross-checked byte-identical with pyca bcrypt on shared salts",
+  "pbkdf2_generator": "deployed cryptacular.pbkdf2 (pure python) with pip pbkdf2 backend"
+ }
+}

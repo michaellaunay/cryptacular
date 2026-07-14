@@ -1,0 +1,31 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  modern:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install and test
+        run: |
+          pip install -e .
+          python -m unittest discover -s cryptacular -t . -p 'test_*.py' -v
+
+  legacy-py36:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Test in a Python 3.6 container (legacy stack target)
+        run: |
+          docker run --rm -v "$PWD":/src -w /src python:3.6-buster bash -ec "
+            pip install --no-cache-dir --upgrade 'pip<22' &&
+            pip install --no-cache-dir 'bcrypt==3.2.2' 'cffi==1.15.1' 'pycparser==2.21' -e . &&
+            python -m unittest discover -s cryptacular -t . -p 'test_*.py' -v
+          "

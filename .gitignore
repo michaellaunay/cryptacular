@@ -1,0 +1,19 @@
+*.egg-info
+*.pyc
+*.pyo
+__pycache__/
+build/
+dist/
+.eggs/
+
+# Delivery artifacts (patches, archives) — apply/extract them, never commit them
+*.patch
+*.diff
+*.zip
+*.tar
+*.tar.*
+*.tgz
+
+# git apply / merge leftovers
+*.rej
+*.orig
